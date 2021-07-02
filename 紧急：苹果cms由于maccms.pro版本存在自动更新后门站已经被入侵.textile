@@ -20,10 +20,9 @@ http://union.maccms.com/html/top10.js   跳转到    http://union.macvideojs.com
 
 http://union.maccms.com/html/top.js     跳转到    http://union.macvideojs.com/html/top.js
 
+!https://user-images.githubusercontent.com/20452515/124227035-989ed980-db3c-11eb-85c3-ee027cced87c.PNG!
 
-![捕获3](https://user-images.githubusercontent.com/20452515/124227035-989ed980-db3c-11eb-85c3-ee027cced87c.PNG)
-
-![捕获4](https://user-images.githubusercontent.com/20452515/124227064-a5233200-db3c-11eb-9afb-92111c5f0e93.PNG)
+!https://user-images.githubusercontent.com/20452515/124227064-a5233200-db3c-11eb-9afb-92111c5f0e93.PNG!
 
 
 这是解密后的代码
