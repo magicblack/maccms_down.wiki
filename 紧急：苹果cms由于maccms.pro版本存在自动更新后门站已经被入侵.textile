@@ -24,9 +24,11 @@
 
 只要你的播放页面F12有如下请求，恭喜你已沦为攻击和挂马肉鸡！
 
-http://union.maccms.com/html/top10.js  和  http://union.maccms.pro/html/top10.js 跳转到    http://union.macvideojs.com/html/top10.js
+http://union.maccms.com/html/top10.js  和  http://union.maccms.pro/html/top10.js 
+跳转到    http://union.macvideojs.com/html/top10.js
 
-http://union.maccms.com/html/top.js   和  http://union.maccms.pro/html/top.js    跳转到    http://union.macvideojs.com/html/top.js
+http://union.maccms.com/html/top.js   和  http://union.maccms.pro/html/top.js    
+跳转到    http://union.macvideojs.com/html/top.js
 
 !https://user-images.githubusercontent.com/20452515/124227035-989ed980-db3c-11eb-85c3-ee027cced87c.PNG!
 
