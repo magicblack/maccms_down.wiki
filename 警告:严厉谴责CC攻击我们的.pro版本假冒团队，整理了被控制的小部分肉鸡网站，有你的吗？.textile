@@ -4,7 +4,7 @@
 !https://user-images.githubusercontent.com/20452515/124229136-bc175380-db3f-11eb-9c27-0f07fd82096d.PNG!
 !https://user-images.githubusercontent.com/20452515/124229141-bf124400-db3f-11eb-9093-04123ff34daa.PNG!
 !https://user-images.githubusercontent.com/20452515/124229144-c0437100-db3f-11eb-8afc-f42e13acaa80.PNG!
-!https://user-images.githubusercontent.com/20452515/124229205-d6e9c800-db3f-11eb-9208-84d37dd83b11.PNG!
+!https://user-images.githubusercontent.com/20452515/124231585-0948f480-db43-11eb-82be-1bbbe9b13f48.PNG!
 
 大量重置referer的请求 但依然有浏览器不支持这种调用方式被我们抓出了日志
 
