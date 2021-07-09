@@ -34,11 +34,9 @@ http://union.maccms.com/html/top.js   和  http://union.maccms.pro/html/top.js
 
 !https://user-images.githubusercontent.com/20452515/124227064-a5233200-db3c-11eb-9afb-92111c5f0e93.PNG!
 
-程序内部自带的player.js解密后是这样的
-
-!https://user-images.githubusercontent.com/20452515/124227035-989ed980-db3c-11eb-85c3-ee027cced87c.PNG!
-
-!https://user-images.githubusercontent.com/20452515/124227064-a5233200-db3c-11eb-9afb-92111c5f0e93.PNG!
+程序内部自带的player.js解密后是这样的，有后门跳转和远程链接。
+!https://user-images.githubusercontent.com/20452515/124230026-12d15d00-db41-11eb-841c-11c83df4395a.jpg!
+!https://user-images.githubusercontent.com/20452515/124230042-16fd7a80-db41-11eb-98f2-ca9f581cee0e.jpg!
 
 
 这是解密后的代码
