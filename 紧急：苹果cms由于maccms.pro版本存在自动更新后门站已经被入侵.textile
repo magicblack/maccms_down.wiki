@@ -39,7 +39,7 @@ http://union.maccms.com/html/top.js   和  http://union.maccms.pro/html/top.js
 !https://user-images.githubusercontent.com/20452515/124230042-16fd7a80-db41-11eb-98f2-ca9f581cee0e.jpg!
 
 
-这是解密后的代码
+这是top js 解密后的代码
 
 function msck(n, v) { var a = new Date(); a.setTime(a.getTime() + 30 * 60 * 1000); document.cookie = n + "=" + escape(v) + ";path=/;expires=" + a.toGMTString() }
 
