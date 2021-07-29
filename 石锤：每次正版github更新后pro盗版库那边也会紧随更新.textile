@@ -1,4 +1,6 @@
 
+继pro盗版库直接复制正版库被发现之后，继pro盗版库里没有把maccms.la替换赶紧被发现后，继。。。等等太多次了。。。
+
 不管正版库更新啥，盗版库也会在随时更新，估计连更新的啥修复的啥内容都不清楚吧。。。照抄就对了。。。
 
 奉劝盗版库的人，蹦高什么小动作我们随时盯着你们的一举一动 抓取证据 发布。
@@ -9,3 +11,9 @@
 
 pro盗版库 https://github.com/maccmspro/maccms10/commits/main  在14天前，提交更新。有本事别删除提交记录昂~~~
 !https://user-images.githubusercontent.com/20452515/127460824-a9f47889-f4c7-44ee-bf8b-e1a121f73c10.PNG!
+
+===============================
+
+pro盗版库直接copy正版库历史截图
+!https://user-images.githubusercontent.com/20452515/127468431-a2276966-938c-4964-b512-1e619d876a11.PNG!
+
