@@ -16,8 +16,6 @@ cloudflare脚本的特点：
 
 
 
-
-
 2是用站群ip服务器。
 
 要先准备一台一个站群服务器，建议一整个c段253IP以上的服务器
@@ -31,6 +29,6 @@ cloudflare脚本的特点：
 点击下载防护脚本，一个python的一个php的。
 
 苹果CMS资源珍藏 - 蓝奏云
-https://​cdn8.lanzoui.com/u/magicblack
+"https://​cdn8.lanzoui.com/u/magicblack":https://​cdn8.lanzoui.com/u/magicblack
 
 苹果cms爱好者
