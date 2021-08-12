@@ -89,6 +89,7 @@ pro盗版程序说它去掉了远程调用 如果遇到抓包不顺利可以看�
 
 !https://user-images.githubusercontent.com/20452515/124230042-16fd7a80-db41-11eb-98f2-ca9f581cee0e.jpg!
 
+!https://user-images.githubusercontent.com/20452515/129127115-0bd488bc-0f9d-4fa8-8c25-43c3fe973b81.png!
 
 我们的价值观永久免费提供绿色开源程序给广大站长使用，决不触碰法律道德底线。
 
