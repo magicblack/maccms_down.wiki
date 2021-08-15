@@ -6,19 +6,19 @@
 
 https://www.maccms.com/update/v10/?c=check&v=2019.1000.0314&p=7.3.4&tp=5.0.24&t=0.013869219251659182&_=1628906776476
 https://www.maccms.com/update/v10/?c=check&v=2020.1000.1080&p=7.3.4&tp=5.0.24&t=0.013869219251659183&_=1628906776477
-https://www.maccms.com/update/v10/?c=check&v=2022.1000.3002&p=7.3.4&tp=5.0.24&t=0.013869219251659184&_=1628906776478
+https://www.maccms.com/update/v10/?c=check&v=2021.1000.2000&p=7.3.4&tp=5.0.24&t=0.013869219251659184&_=1628906776478
 
 https://www.maccms.com/update/v8/?c=check&v=2019.1003&p=7.3.4&t=0.4134381905539173
 https://www.maccms.com/update/v8/?c=check&v=2020.1020&p=7.3.4&t=0.4134381905539174
-https://www.maccms.com/update/v8/?c=check&v=2022.3003&p=7.3.4&t=0.4134381905539175
+https://www.maccms.com/update/v8/?c=check&v=2021.2000&p=7.3.4&t=0.4134381905539175
 
 https://update.maccms.pro/v10/?c=check&v=2020.1000.3002&p=7.3.4&tp=5.0.24&t=0.013869219251659182&_=1628906776476
 https://update.maccms.pro/v10/?c=check&v=2020.1000.3002&p=7.3.4&tp=5.0.24&t=0.013869219251659182&_=1628906776476
-https://update.maccms.pro/v10/?c=check&v=2020.1000.3002&p=7.3.4&tp=5.0.24&t=0.013869219251659182&_=1628906776476
+https://update.maccms.pro/v10/?c=check&v=2021.1000.2000&p=7.3.4&tp=5.0.24&t=0.013869219251659182&_=1628906776476
 
 https://update.maccms.pro/v8/?c=check&v=2019.1003&p=7.3.4&t=0.4134381905539173
 https://update.maccms.pro/v8/?c=check&v=2020.1020&p=7.3.4&t=0.4134381905539174
-https://update.maccms.pro/v8/?c=check&v=2022.3003&p=7.3.4&t=0.4134381905539175
+https://update.maccms.pro/v8/?c=check&v=2021.2000&p=7.3.4&t=0.4134381905539175
 
 
 
