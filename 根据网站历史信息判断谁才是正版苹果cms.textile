@@ -5,6 +5,10 @@
 但是历史是不容质疑的，可以证明谁是正版。
 
 纵观搜索引擎的 历史快照， 还有 国际上著名的专门做网站历史快照的站点
+
+https://www.baidu.com/s?ie=utf-8&f=8&rsv_bp=1&tn=baidu&wd=https%3A%2F%2Fgithub.com%2Fmagicblack%2Fmaccms_down   
+百度一下官方github地址看19年20年历史网页
+
 web.archive.org
 https://web.archive.org/web/20190222203811/http://www.maccms.com/about.html
 https://web.archive.org/web/20190222203811/http://www.maccms.com/down.html
