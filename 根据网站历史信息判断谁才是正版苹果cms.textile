@@ -14,48 +14,4 @@ https://web.archive.org/web/20190222203811/http://www.maccms.com/about.html
 https://web.archive.org/web/20190222203811/http://www.maccms.com/down.html
 
 
-还有2个专门查询whois历史的网站，
-
-https://www.benmi.com/whoishistory/maccms.com/20170907054101
-
-历史查询 - 金名网whois查询
-​123.4.cn/history/result?s=maccms.com
-chinaz查询ns记录
-
-nslookup查询 - 站长工具
-​tool.chinaz.com/nslookup/
-
-
-使用过cloudfalre的都知道，每个账户的DNS服务器名称都是不一样的，如果没有账户权限添加域名+配置解析也无法正常访问。
-
-com域名从2020年起到2021年6月份域名被盗dns服务器没有改变过，期间http://union.maccms.com服务是一直可以访问的。
-
-来查一下http://maccms.com的whois历史： 2020-10-18 21:18
-
-其中一项
-
-DNS服务器 NameServer
-
-CLYDE.NS.CLOUDFLARE.COM
-
-JADE.NS.CLOUDFLARE.COM
-
-
-
-https://www.benmi.com/whoishistory/maccms.net/20201018211901
-​www.benmi.com/whoishistory/maccms.net/20201018211901
-来看看http://maccms.net的whois历史： 2020-10-18 21:19
-
-其中一项
-
-DNS服务器 NameServer
-
-CLYDE.NS.CLOUDFLARE.COM
-
-JADE.NS.CLOUDFLARE.COM
-
-
-现在http://maccms.net已经找回并且指向了这个ns服务器，可以正常访问。 com域名我们正在努力找回，期待好消息吧！！！
-
-
 说明我们就是原持有人正版cms！！！ 请认准苹果cms唯一更新渠道https://github.com/magicblack
