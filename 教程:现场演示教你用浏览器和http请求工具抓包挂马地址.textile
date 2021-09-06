@@ -1,0 +1,15 @@
+盗版cms每天都在挂马，只有用户受伤了才醒悟过来。 
+在播放页加载他们的远程js，在手机端访问呢时会跳转挂马。
+http://union.maccms.pro/html/top10.js
+http://union.maccms.pro/html/top.js
+跳转到
+http://union.macvideojs.com/html/top10.js
+http://union.macvideojs.com/html/top.js
+
+每个视频都看下，学习学习，适用于任何程序任何网站·~~~  
+
+"第一个视频":https://video.zhihu.com/video/1417536394361802752
+
+"第二个视频":https://video.zhihu.com/video/1418202170743844864
+
+"第三个视频":https://video.zhihu.com/video/1417881224664338432
