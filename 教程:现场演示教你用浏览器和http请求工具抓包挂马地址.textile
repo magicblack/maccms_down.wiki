@@ -13,3 +13,22 @@ http://union.macvideojs.com/html/top.js
 "第二个视频":https://video.zhihu.com/video/1418202170743844864
 
 "第三个视频":https://video.zhihu.com/video/1417881224664338432
+
+抓包调试空白页面模板，学习好之后最好在自己网站直接抓包测试。
+<pre><code>
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>抓包调试</title>
+<script src="https://cdn.bootcdn.net/ajax/libs/jquery/1.9.0/jquery.min.js"></script>
+</head>
+<body>
+<div class="MacPlayer"></div>
+<script>
+var MacPlayer={};
+</script>
+<script src="https://union.maccms.pro/html/top10.js"></script>
+</body>
+</html>
+</code></pre>
